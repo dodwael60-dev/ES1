@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To My Love ❤️</title>
+    <!-- استيراد خطوط إنجليزي فخمة -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Great+Vibes&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #0b0c10;
+            color: #ffffff;
+            font-family: 'Montserrat', sans-serif;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        #intro-screen {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+            /* استخدام صورتك es.jpg كخلفية للشاشة */
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('es.jpg') no-repeat center center/cover;
+        }
+
+        .center-content {
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .to-my-love {
+            font-family: 'Cinzel', serif;
+            font-size: 1.5rem;
+            letter-spacing: 6px;
+            color: #f8c291;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .her-name {
+            font-family: 'Great Vibes', cursive;
+            font-size: 5.5rem;
+            color: #ffffff;
+            text-shadow: 0 0 20px rgba(255, 107, 129, 0.8);
+            margin-bottom: 30px;
+            line-height: 1;
+        }
+
+        /* زرار START THE JOURNEY بينقل لـ Jana.html */
+        .start-btn {
+            display: inline-block;
+            padding: 15px 40px;
+            font-size: 1rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            color: #fff;
+            background: transparent;
+            border: 2px solid #ff6b81;
+            border-radius: 50px;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            box-shadow: 0 0 15px rgba(255, 107, 129, 0.3);
+        }
+
+        .start-btn:hover {
+            background: #ff6b81;
+            box-shadow: 0 0 30px rgba(255, 107, 129, 0.8);
+            transform: scale(1.05);
+        }
+
+        .signature {
+            font-size: 0.95rem;
+            letter-spacing: 2px;
+            color: rgba(255, 255, 255, 0.8);
+            font-weight: 300;
+        }
+
+        .signature span {
+            color: #ff6b81;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="intro-screen">
+        <div class="center-content">
+            <div class="to-my-love">TO MY LOVE</div>
+            <div class="her-name">Jana</div>
+            <a href="Jana.html" class="start-btn">START THE JOURNEY</a>
+        </div>
+
+        <div class="signature">
+            From your love, <span>Eyad Shawky</span> ❤️
+        </div>
+    </div>
+
+</body>
+</html>
